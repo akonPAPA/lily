@@ -12,6 +12,12 @@ The canonical specification is [`Lily.md`](Lily.md). The active build plan
 > **Boundary:** the cloud backend only distributes models/assets/updates. The
 > conversation — wake word, ASR, SLM, TTS, persona — always runs on your machine.
 
+## Live Demo
+
+<p align="center">
+  <img src="docs/lily-demo.gif" alt="Lily AI Desktop Companion — desktop animations and local voice interaction" width="100%">
+</p>
+
 ## Status
 
 Working prototype. A transparent JavaFX overlay renders Lily on the desktop with a calm
